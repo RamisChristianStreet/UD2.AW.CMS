@@ -1,0 +1,9 @@
+/* Aspecte > Personalitza > CSS addicional */
+a{color:#c25e00}a:hover{color:#8a3f00}
+.site-header,.site-footer,#masthead,#colophon{background:#e8710a!important;color:#fff!important}
+.site-header a,.site-footer a,#masthead a,#colophon a{color:#fff!important}
+h1,h2,h3,.entry-title a{color:#b85600}
+.widget{border:1px solid #f3c28f;background:#fffaf5;padding:1rem;border-radius:6px}
+.main-navigation,#site-navigation{text-align:center}
+.main-navigation ul,#site-navigation ul{display:flex;justify-content:center;flex-wrap:wrap}
+button,input[type=submit]{background:#e8710a;color:#fff;border:0}
