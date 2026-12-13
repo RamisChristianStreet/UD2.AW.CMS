@@ -1,0 +1,13 @@
+/* Pàgina MediaWiki:Common.css - tema taronja */
+:root{--taronja:#e8710a}
+body{background:#fff3e6}
+.mw-body,.vector-body,#content{background:#fffaf5;border-color:#e8710a}
+a{color:#c25e00}a:visited{color:#8a3f00}
+h1,h2,h3{color:#b85600;border-color:#e8710a}
+#mw-head,.vector-header,.vector-sticky-header{background:#e8710a}
+#p-personal a,.vector-user-links a{color:#fff}
+.vector-menu-heading,#mw-panel .portal h3{color:#b85600}
+/* Desplegable: el menú Llenguatges es mostra en passar el ratolí */
+#p-Llenguatges .vector-menu-content-list,#p-Llenguatges .body{display:none}
+#p-Llenguatges:hover .vector-menu-content-list,#p-Llenguatges:hover .body{display:block}
+#p-Llenguatges .vector-menu-heading::after{content:" ▾"}

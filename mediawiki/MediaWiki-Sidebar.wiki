@@ -1,0 +1,11 @@
+* navigation
+** mainpage|mainpage-description
+** recentchanges-url|recentchanges
+* Llenguatges
+** Python|Python
+** PHP|PHP
+** JavaScript|JavaScript
+* Manuals
+** Manuals|Manuals
+* Enllaços
+** Enllaços|Enllaços
