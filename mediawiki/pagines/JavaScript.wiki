@@ -1,0 +1,4 @@
+[[File:javascript.png|thumb|center|600px|JavaScript]]
+
+== JavaScript ==
+JavaScript s'executa al navegador i fa les pàgines interactives.

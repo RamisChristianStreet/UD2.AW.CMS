@@ -1,0 +1,4 @@
+[[File:php.png|thumb|center|600px|PHP]]
+
+== PHP ==
+PHP s'executa al servidor. Joomla, WordPress i MediaWiki estan fets amb PHP.

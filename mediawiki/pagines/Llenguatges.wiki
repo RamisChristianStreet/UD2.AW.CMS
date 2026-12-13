@@ -1,0 +1,4 @@
+[[File:llenguatges.png|thumb|center|600px|Llenguatges]]
+
+== Llenguatges ==
+Pàgina principal dels llenguatges. Triau-ne un: [[Python]], [[PHP]] o [[JavaScript]].

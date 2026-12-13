@@ -1,0 +1,4 @@
+[[File:python.png|thumb|center|600px|Python]]
+
+== Python ==
+Python és un llenguatge d'alt nivell molt llegible. S'usa en scripts, ciència de dades i web.

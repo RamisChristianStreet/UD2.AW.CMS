@@ -1,0 +1,4 @@
+[[File:manuals.png|thumb|center|600px|Manuals]]
+
+== Manuals ==
+Manuals inventats: instal·lació de XAMPP, còpia de seguretat i restauració.

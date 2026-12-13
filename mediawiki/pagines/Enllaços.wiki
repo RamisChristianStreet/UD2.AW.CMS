@@ -1,0 +1,6 @@
+[[File:enllacos.png|thumb|center|600px|Enllaços]]
+
+== Enllaços ==
+* [https://www.w3schools.com/ W3Schools]
+* [https://www.w3.org/ W3C]
+* [https://www.mediawiki.org/ MediaWiki]
