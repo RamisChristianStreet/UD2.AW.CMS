@@ -1,0 +1,15 @@
+/* user.css - Cassiopeia taronja. Copiar a media/templates/site/cassiopeia/css/user.css */
+:root{--cassiopeia-color-primary:#e8710a;--cassiopeia-color-hover:#b85600;--cassiopeia-color-link:#c25e00;--link-color:#c25e00;--link-hover-color:#8a3f00}
+.container-header{background-color:#e8710a;background-image:none}
+.container-header .mod-menu a,.container-header .navbar-brand{color:#fff}
+.container-header .mod-menu a:hover{background:#b85600;color:#fff}
+.container-footer{background-color:#e8710a;background-image:none;color:#fff}
+.container-footer a{color:#fff;text-decoration:underline}
+.btn-primary{background-color:#e8710a;border-color:#b85600}
+.btn-primary:hover{background-color:#b85600}
+h1,h2,h3{color:#b85600}
+/* Menú principal centrat: al mòdul, camp "Classe del mòdul" = menu-centrat */
+.menu-centrat ul.mod-menu,.menu-centrat .mod-menu{display:flex;justify-content:center;flex-wrap:wrap;margin:0;padding:0}
+.menu-centrat{text-align:center;background:#fff3e6;padding:.5rem}
+.menu-centrat a{color:#8a3f00;font-weight:bold;padding:.5rem 1rem}
+.sidebar-left,.sidebar-right{border:1px solid #f3c28f;border-radius:6px;padding:.5rem;background:#fffaf5}
